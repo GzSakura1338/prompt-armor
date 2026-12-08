@@ -1,0 +1,12 @@
+{
+  "id": "armor-deepseek",
+  "name": "Prompt armor (DeepSeek)",
+  "plugin": "prompt-armor",
+  "enabled": true,
+  "models": ["deepseek-chat", "deepseek-reasoner"],
+  "config": {
+    "profile": "purge",
+    "replyProbe": true,
+    "replyStrip": false
+  }
+}
