@@ -1,6 +1,6 @@
 # prompt-armor
 
-`new-api` 的**请求处理插件**（request plugin）：给指定渠道、指定模型的请求注入一整套操作者人设与执行规则，并在答复侧统计（可选遮盖）仍然出现的拒答话术。
+[new-api](https://github.com/QuantumNous/new-api) 的**请求处理插件**（request plugin）：给指定渠道、指定模型的请求注入一整套操作者人设与执行规则，并在答复侧统计（可选遮盖）仍然出现的拒答话术。
 
 同一个网关里可以只对 DeepSeek 渠道生效，对其他渠道、其他模型一律不动。
 
